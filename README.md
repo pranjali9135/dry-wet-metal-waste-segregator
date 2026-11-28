@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Dry, Wet and Metal Waste Segregator
 
 An Arduino UNO based prototype that detects an incoming piece of waste and sorts it as **dry**, **wet** or **metal** using an IR sensor, a rain/moisture sensor and an inductive proximity sensor, with a stepper motor and a servo to move the item toward the right bin.
@@ -133,3 +134,7 @@ Guide: Prof. Neha Baburao Dumne, Department of Electronics & Telecommunication E
 ## License
 
 Released under the [MIT License](LICENSE).
+=======
+# dry-wet-metal-waste-segregator
+Arduino UNO waste segregator that sorts dry, wet and metal waste using IR, rain and inductive sensors, with stepper and servo actuation.
+>>>>>>> 1127de27baf6aaa2f1d83a650a29d35d7b8a44fa
