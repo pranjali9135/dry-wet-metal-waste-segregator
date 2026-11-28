@@ -1,0 +1,24 @@
+# Arduino build output
+build/
+*.hex
+*.elf
+*.eep
+*.bin
+*.map
+
+# Arduino IDE / CLI local state
+.vscode/
+.idea/
+*.code-workspace
+sketch.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor backups / temp
+*~
+*.swp
+*.tmp
+*.bak
